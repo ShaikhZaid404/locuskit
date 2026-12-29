@@ -16,6 +16,50 @@ If `exiftool` is absent, use Python + Pillow (`Image.getexif()` → GPS IFD `348
 
 ---
 
+## 1.5. Best-Effort Enhancement for Blurry / Low-Res Images
+When text, storefronts, poles, or distant landmarks are blurry, pixelated, or underexposed, try fast local enhancement using already-installed tools (stop and continue with unenhanced clues if enhancement still cannot recover readable detail):
+
+```python
+# Zero-extra-model crop + upscale + sharpen with Python Pillow
+from pathlib import Path
+from PIL import Image, ImageEnhance, ImageFilter, ImageOps
+
+out = Path("/tmp/locus_enhance")
+out.mkdir(exist_ok=True)
+img = Image.open("photo.jpg").convert("RGB")
+w, h = img.size
+
+# 1) Full-frame 4x Lanczos upscale + light contrast/unsharp pass
+full = img.resize((w * 4, h * 4), Image.Resampling.LANCZOS)
+full = ImageOps.autocontrast(full, cutoff=1)
+full = full.filter(ImageFilter.UnsharpMask(radius=1.5, percent=140, threshold=2))
+full.save(out / "full_enhanced_4x.jpg", quality=92)
+
+# 2) Region crop example (fractional box: left, top, right, bottom)
+box = (int(w * 0.0), int(h * 0.25), int(w * 0.35), int(h * 0.55))
+cw, ch = box[2] - box[0], box[3] - box[1]
+crop = img.crop(box).resize((cw * 6, ch * 6), Image.Resampling.LANCZOS)
+crop = crop.filter(ImageFilter.UnsharpMask(radius=1.5, percent=160, threshold=2))
+crop.save(out / "crop_sign.jpg", quality=92)
+ImageEnhance.Contrast(ImageOps.grayscale(crop)).enhance(1.6).save(out / "crop_sign_gray.jpg", quality=92)
+```
+
+```bash
+# FFmpeg alternative (denoise + upscale + unsharp + mild contrast)
+ffmpeg -y -i photo.jpg \
+  -vf "hqdn3d=1.5:1.5:4:4,scale=iw*4:ih*4:flags=lanczos,unsharp=5:5:1.2:5:5:0.0,eq=contrast=1.12" \
+  /tmp/locus_enhance/ffmpeg_enhanced.jpg
+```
+
+*(If OpenCV `cv2`, ImageMagick `magick`, or `realesrgan-ncnn-vulkan` is already installed on the machine, you may use CLAHE / deconvolution / super-resolution too — keep it local and optional.)*
+
+**Anti-artifact rule:**
+- Always inspect **both** the raw crop and the enhanced crop side by side.
+- **Never** treat sharpening ringing, bicubic halos, or AI-super-resolution guesses as verified letters/digits/plate numbers.
+- If text stays unreadable, mark it unreadable honestly and rely on landmarks, poles, vehicles, umbrellas/markets, and road layout. Clean up `/tmp/locus_enhance` after finishing.
+
+---
+
 ## 2. OpenStreetMap Free Geocoding (No API Key)
 When a unique shop name, street sign, or route intersection is readable:
 

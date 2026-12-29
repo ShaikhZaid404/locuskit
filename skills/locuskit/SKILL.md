@@ -36,7 +36,13 @@ Always run these stages in order. Never jump to a country name on a single weak 
 ### Stage 1 — Local Metadata Fast-Path (If File Path Provided)
 If the image is a local file and shell/Python tools are available, check EXIF/XMP GPS coordinates first (see [references/verification.md](references/verification.md)).
 - **If valid GPS exists:** Stop guessing. Verify reverse geocoding via OpenStreetMap Nominatim if online, and return the exact verified Google Maps pin + Street View link, noting source = `EXIF GPS`.
-- **If stripped/absent:** Continue to Stage 2.
+- **If stripped/absent:** Continue to Stage 1.5 (if blurry/low-res) or Stage 2.
+
+### Stage 1.5 — Best-Effort Enhancement for Blurry / Low-Res Images
+If the photo is low-resolution, compressed, dark, noisy, or blurry (e.g., `< 600px` wide or unreadable storefronts/signs/plates), attempt **local best-effort enhancement** before giving up on OCR or landmarks (see copy-paste commands in [references/verification.md](references/verification.md)):
+1. **Use whatever tools are installed** — e.g., Python `Pillow` / `numpy` (Lanczos/bicubic upscale 2×–4×, `UnsharpMask`, `ImageOps.autocontrast`, sharpness boost), `ffmpeg` (`scale`, `unsharp`, `eq`, `hqdn3d`), `ImageMagick` (`magick`/`convert`), `opencv` (`cv2` CLAHE / denoising), or a local super-resolution tool (`realesrgan-ncnn-vulkan`) *if already installed* (do not install giant weights unprompted).
+2. **Make targeted crops** around high-value regions: storefronts/signs (plus grayscale contrast crop), license plates (visual format only), landmarks/rooflines, utility poles, and street vehicles.
+3. **Anti-artifact & graceful fallback rule:** Always compare every enhanced crop against the **original unsharpened frame** so JPEG ringing or sharpening halos are **never** hallucinated as letters or digits. If enhancement helps, use the recovered detail in Stages 2–5; if the image stays too blurry to read, note that honestly and continue with structural/silhouette/environment clues instead of stalling or inventing text. Delete temporary crop files when finished.
 
 ### Stage 2 — Hard Text & Unique Identifiers (OCR First)
 Scan every readable pixel before interpreting scenery:

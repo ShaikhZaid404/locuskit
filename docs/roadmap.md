@@ -10,9 +10,9 @@ LocusKit `v0.1` intentionally ships **AI Skill + 25-country clue database + docu
    - `v0.1` runs strictly through AI agent skill hosts (`Antigravity`, `Claude Code`, `Codex`, `Cursor`) plus `tests/validate_clues.py`.
    - Scheduled for `v0.2`: Python CLI (`locus exif`, `locus clues`, `locus lookup`, `locus annotate`) with Pillow bounding-box image annotation.
 
-2. **Country-level clue files only (partial regional sub-division coverage)**
-   - Several countries — notably India (`IN`), United States (`US`), Brazil (`BR`), Australia (`AU`), and Turkey (`TR`) — have rich state/province plate prefixes, scripts, or pole types referenced only qualitatively inside `regional_coverage_note`.
-   - Scheduled for `v0.2` / `v0.3`: dedicated sub-division JSON schema (`clues/subdivisions/IN-MH.json`, `US-CA.json`, `BR-DDD.json`, etc.).
+2. **Country-level clue files only (partial regional & country coverage)**
+   - Several countries — notably India (`IN`), United States (`US`), Brazil (`BR`), Australia (`AU`), and Turkey (`TR`) — have rich state/province plate prefixes, scripts, or pole types referenced only qualitatively inside `regional_coverage_note`, and high-traffic countries outside the initial 25 (e.g., Philippines `PH`) are queued for expansion.
+   - Scheduled for `v0.2` / `v0.3`: dedicated sub-division JSON schema (`clues/subdivisions/IN-MH.json`, `US-CA.json`, `BR-DDD.json`, etc.) plus broader Southeast Asia, LATAM, and Africa country files.
 
 ---
 
