@@ -1,0 +1,37 @@
+{
+  "iso2": "NL",
+  "name": "Netherlands",
+  "region": "Europe",
+  "driving_side": "right",
+  "tld": ".nl",
+  "calling_code": "+31",
+  "scripts": [
+    "Latin"
+  ],
+  "diacritics": [
+    "ij",
+    "ë",
+    "é"
+  ],
+  "road_markings": "Distinctive dashed outer edge lines on 60–80 km/h roads with separate brick-red asphalt cycling paths ('fietspad') flanking streets.",
+  "bollards": "Short white rounded-rectangle posts with angled red front-right / white left reflectors, often black-tipped.",
+  "poles_and_lights": "Minimal overhead power wires (mostly buried); sleek modern tapered steel streetlights with arched LED luminaires.",
+  "license_plates": "Bright yellow front AND rear plates with black text and blue left EU 'NL' strip (instant high-confidence clue).",
+  "signage": "Blue directional boards with white text and crisp arrows (including red-trimmed cycle signposts 'paddenstoelen'); black-and-white street signs with small municipal crests.",
+  "street_suffixes": [
+    "straat",
+    "laan",
+    "weg",
+    "gracht",
+    "plein",
+    "kade",
+    "dijk"
+  ],
+  "environment": "Ultra-flat polder horizon, canals and drawbridges, clean brown/red brick rowhouses with tall narrow windows and stepped gables.",
+  "disambiguators": [
+    "Yellow license plates on BOTH front and rear cars (Luxembourg also yellow; distinguish by signage/language)",
+    "Widespread red-brick/red-asphalt dedicated cycle tracks",
+    "Virtually zero overhead electrical wires + Dutch 'ij' digraphs and 'straat/laan/gracht'"
+  ],
+  "regional_coverage_note": "Country-level v0.1 profile; Flemish Belgium comparison rules deferred."
+}

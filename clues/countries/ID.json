@@ -1,0 +1,31 @@
+{
+  "iso2": "ID",
+  "name": "Indonesia",
+  "region": "Asia",
+  "driving_side": "left",
+  "tld": ".id",
+  "calling_code": "+62",
+  "scripts": [
+    "Latin"
+  ],
+  "diacritics": [],
+  "road_markings": "White dashed/solid center and outer lines; black-and-white painted stone curbs along towns and arterial corridors.",
+  "bollards": "Low concrete posts painted white with black-and-white bands or red/white kilometer markers.",
+  "poles_and_lights": "Thin metal/concrete cylindrical poles often grouped tightly with overhead cables; small colored bands near bottoms in urban areas.",
+  "license_plates": "Signature BLACK license plates with white alphanumeric text (three stacked rows: region letter code, numbers/expiry month-year; newer white plates gradually rolling out since 2022).",
+  "signage": "Green overhead directional boards with white text, white-and-black regulatory signs; common shop words: 'Jalan', 'Warung', 'Toko', 'Apotek', 'Buka', 'Jual'.",
+  "street_suffixes": [
+    "Jalan",
+    "Jl.",
+    "Gang",
+    "Gg.",
+    "Raya"
+  ],
+  "environment": "Equatorial tropical vegetation, red terracotta tiled roofs on low houses, dense scooter traffic, volcanic ridges, Indonesian brand storefronts (Indomaret, Alfamart).",
+  "disambiguators": [
+    "Black license plates with white text and visible MM·YY expiry line (Malaysia lacks the expiry stamp & uses narrower font)",
+    "Vocabulary like 'Jalan', 'Warung', 'Apotek', 'Kota', 'Kabupaten' (vs Malay 'Kedai', 'Klinik', 'Bandar')",
+    "Left-hand traffic + red terracotta tiled low homes + volcanic silhouettes"
+  ],
+  "regional_coverage_note": "Country-level v0.1 profile; Java/Sumatra/Bali/Sulawesi sub-guides deferred to v0.2."
+}

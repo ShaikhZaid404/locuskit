@@ -1,0 +1,39 @@
+{
+  "iso2": "CA",
+  "name": "Canada",
+  "region": "North America",
+  "driving_side": "right",
+  "tld": ".ca",
+  "calling_code": "+1",
+  "scripts": [
+    "Latin"
+  ],
+  "diacritics": [
+    "é",
+    "è",
+    "ê",
+    "à",
+    "ç"
+  ],
+  "road_markings": "Yellow single/double center lines and white outer edge lines (identical base style to US), occasional worn winter-salt asphalt.",
+  "bollards": "Orange/black reflective snow-plow markers and provincial chevron posts near bridges and northern curves.",
+  "poles_and_lights": "Wooden utility poles with metal brackets and transformers; horizontal or vertical suspended traffic lights with yellow/black backboards.",
+  "license_plates": "Short North American 2:1 rectangle (very similar to US); front plate not required in Quebec/Alberta/several provinces.",
+  "signage": "White vertical rectangular speed signs reading 'MAXIMUM' (key separator from US 'SPEED LIMIT'!); green Trans-Canada maple-leaf shield; bilingual EN/FR signs (and 'ARRÊT' STOP in Quebec).",
+  "street_suffixes": [
+    "Street",
+    "Avenue",
+    "Road",
+    "Boulevard",
+    "Drive",
+    "Crescent",
+    "Rue"
+  ],
+  "environment": "Wide northern skies, spruce/pine/maple forests, vinyl-sided gabled suburban homes, red-and-white Canada Post community mailboxes.",
+  "disambiguators": [
+    "Speed signs read 'MAXIMUM' (km/h) instead of US 'SPEED LIMIT' (mph)",
+    "Green maple-leaf Trans-Canada shield & .ca domains",
+    "Bilingual English/French signage ('ARRÊT' STOP in Quebec)"
+  ],
+  "regional_coverage_note": "Country-level v0.1 profile; provincial highway shields pending."
+}

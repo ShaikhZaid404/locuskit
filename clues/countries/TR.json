@@ -1,0 +1,42 @@
+{
+  "iso2": "TR",
+  "name": "Turkey",
+  "region": "Asia",
+  "driving_side": "right",
+  "tld": ".tr",
+  "calling_code": "+90",
+  "scripts": [
+    "Latin"
+  ],
+  "diacritics": [
+    "ğ",
+    "ş",
+    "ı",
+    "İ",
+    "ö",
+    "ü",
+    "ç"
+  ],
+  "road_markings": "Wide smooth asphalt divided highways; black-and-white or red-and-white painted curbs; clear yellow/white median barriers.",
+  "bollards": "Flat white posts with thick red reflective strips near top (red right / white left), often spaced along multi-lane intercity corridors.",
+  "poles_and_lights": "Tall galvanized steel poles with sweeping curved arms along highways; dense concrete utility poles in smaller inland towns.",
+  "license_plates": "White plate with blue left 'TR' strip (non-EU), 2-digit province code (01–81) + 1-3 letters + 2-4 digits.",
+  "signage": "Blue city-entry/direction boards with white text, green motorway signs ('O-'), yellow/orange warning signs; distinctive 'DUR' octagonal STOP sign.",
+  "street_suffixes": [
+    "Caddesi",
+    "Cad.",
+    "Sokağı",
+    "Sokak",
+    "Sk.",
+    "Bulvarı",
+    "Blv.",
+    "Mahallesi"
+  ],
+  "environment": "Dry Anatolian plateaus, red-tiled multi-story apartment blocks with water tanks/solar panels, minarets on horizons, coastal Mediterranean pines.",
+  "disambiguators": [
+    "Unique Turkish characters ğ, ş, dotless ı, dotted capital İ",
+    "Octagonal STOP sign reads 'DUR' + blue 'TR' plate strip with 01–81 province codes",
+    "Caddesi / Sokağı / Mahallesi abbreviations on storefronts"
+  ],
+  "regional_coverage_note": "Country-level v0.1 profile; province code map planned for v0.2."
+}

@@ -1,0 +1,33 @@
+{
+  "iso2": "US",
+  "name": "United States",
+  "region": "North America",
+  "driving_side": "right",
+  "tld": ".com",
+  "calling_code": "+1",
+  "scripts": [
+    "Latin"
+  ],
+  "diacritics": [],
+  "road_markings": "Double yellow center lines and crisp solid white outer lines on highways and suburban arterials; bold white STOP bars.",
+  "bollards": "Low flexible roadside delineators varying by state DOT; metal W-beam guardrails and timber/steel end terminals.",
+  "poles_and_lights": "Wooden creosote utility poles with crossarms and cylindrical pole-mounted transformers; mast-arm suspended horizontal yellow/black traffic signals.",
+  "license_plates": "Short North American rectangle (2:1 ratio) with colorful state graphics — heavily blurred on Street View; front plate absent in ~20 states.",
+  "signage": "Iconic white Interstate/US Route shields (red-blue Interstate shield, black-white US shield), green overhead exit signs, yellow diamond warning signs, 'SPEED LIMIT' (not 'MAXIMUM'!).",
+  "street_suffixes": [
+    "Street",
+    "Avenue",
+    "Boulevard",
+    "Road",
+    "Drive",
+    "Parkway",
+    "Lane"
+  ],
+  "environment": "Wide suburban setbacks, driveways, asphalt shingle roofs, clapboard/brick siding, big-box retail plazas, vast regional biomes from desert to forest.",
+  "disambiguators": [
+    "White rectangular 'SPEED LIMIT XX' sign (Canada reads 'MAXIMUM XX')",
+    "Double yellow center line + red/blue Interstate shield + mph distances",
+    "Missing front license plates common in southern/eastern states"
+  ],
+  "regional_coverage_note": "Country-level v0.1 profile; state DOT/plate/flora guides deferred to v0.2."
+}

@@ -1,0 +1,40 @@
+{
+  "iso2": "IT",
+  "name": "Italy",
+  "region": "Europe",
+  "driving_side": "right",
+  "tld": ".it",
+  "calling_code": "+39",
+  "scripts": [
+    "Latin"
+  ],
+  "diacritics": [
+    "à",
+    "è",
+    "é",
+    "ì",
+    "ò",
+    "ù"
+  ],
+  "road_markings": "Solid white outer edge lines; blue lines mark paid parking bays, yellow lines mark reserved/bus lanes; narrow urban lanes.",
+  "bollards": "Black-and-white vertical posts with red right reflector and white left reflector, OR thin black top band with small red/white lens.",
+  "poles_and_lights": "Concrete round/octagonal poles and ornate bracketed wall lanterns mounted directly on historic masonry facades.",
+  "license_plates": "White plate with blue strips on BOTH left ('I') and right sides, AND a noticeably smaller/shorter front license plate than other EU countries.",
+  "signage": "Blue provincial/intercity direction signs, green autostrada signs, white urban signs; distinctive black-and-yellow striped poles on curves.",
+  "street_suffixes": [
+    "via",
+    "viale",
+    "corso",
+    "piazza",
+    "vicolo",
+    "strada",
+    "largo"
+  ],
+  "environment": "Warm ochre/sienna plastered walls, dark green louvered shutters, tiled Roman roofs, narrow stone alleys, umbrella pines and cypresses.",
+  "disambiguators": [
+    "Noticeably smaller front license plate with blue bands on BOTH sides",
+    "Street plaques reading 'Via', 'Corso', 'Piazza' (often marble plaques on corners)",
+    "Blue paid-parking lines and green autostrada vs blue state-road signs"
+  ],
+  "regional_coverage_note": "Country-level v0.1 profile; North vs South road condition profiles pending."
+}

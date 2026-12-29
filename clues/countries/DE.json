@@ -1,0 +1,38 @@
+{
+  "iso2": "DE",
+  "name": "Germany",
+  "region": "Europe",
+  "driving_side": "right",
+  "tld": ".de",
+  "calling_code": "+49",
+  "scripts": [
+    "Latin"
+  ],
+  "diacritics": [
+    "ä",
+    "ö",
+    "ü",
+    "ß"
+  ],
+  "road_markings": "Crisp solid white outer edge lines and white dashed center lines; frequent cycle lanes painted red at junctions.",
+  "bollards": "White flat-faced post with angled diagonal black band near the top, single tall white rectangle on front, double round white dots on rear.",
+  "poles_and_lights": "Galvanized cylindrical steel or painted dark gray streetlights; very few overhead wooden distribution wires inside towns.",
+  "license_plates": "White EU plate ('D' blue left strip), 1-3 letter city code + circular state seal & TÜV sticker + letters/digits.",
+  "signage": "White warning signs with red triangle border; yellow rectangular Bundesstraße direction boards ('B' numbers) and blue Autobahn shields ('A' numbers); black-on-white street plaques.",
+  "street_suffixes": [
+    "straße",
+    "str.",
+    "weg",
+    "platz",
+    "allee",
+    "gasse",
+    "ring"
+  ],
+  "environment": "Orderly brick or stucco houses with steep slate/terracotta pitched roofs, manicured towns, half-timbered villages, dense Autobahn noise barriers.",
+  "disambiguators": [
+    "Presence of ß (Eszett) and city-prefix sticker plates ('D')",
+    "Angled black-band bollards with double rear dots",
+    "Yellow Bundesstraße directional signs paired with white warning triangles"
+  ],
+  "regional_coverage_note": "Country-level v0.1 profile; East vs West architectural traits deferred to v0.2."
+}

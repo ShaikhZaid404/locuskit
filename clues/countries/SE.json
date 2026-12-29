@@ -1,0 +1,36 @@
+{
+  "iso2": "SE",
+  "name": "Sweden",
+  "region": "Europe",
+  "driving_side": "right",
+  "tld": ".se",
+  "calling_code": "+46",
+  "scripts": [
+    "Latin"
+  ],
+  "diacritics": [
+    "å",
+    "ä",
+    "ö"
+  ],
+  "road_markings": "Short dashed white outer edge lines (signature Nordic clue) with white dashed or solid center lines; rarely uses yellow center lines except temporary work zones.",
+  "bollards": "White rounded/flat-faced delineator posts with a black/dark top band and rectangular orange-yellow or white/red reflectors depending on road side.",
+  "poles_and_lights": "Plain wooden or galvanized steel utility/lighting poles; street lights are often municipality-specific metal or gray/blue-gray arms—verify alongside road lines and signs rather than pole color alone.",
+  "license_plates": "White rectangular EU plate with blue left strip ('S'), 3 letters + 3 digits (or 2 digits + 1 letter on newer plates); older plates lack the EU strip.",
+  "signage": "Yellow-background warning and regulatory signs with thick red borders (no white warning interior); blue square pedestrian crossing sign with figure walking across 4 stripes; yellow direction boards with black text.",
+  "street_suffixes": [
+    "gatan",
+    "vägen",
+    "gränd",
+    "torget",
+    "allén",
+    "stigen"
+  ],
+  "environment": "Red/ochre timber houses ('Falu rödfärg') with white corner trim, spruce/pine/birch boreal forests, glacial granite outcrops, crisp flat-to-rolling terrain.",
+  "disambiguators": [
+    "Uses å/ä/ö with NO æ/ø (separates from Norway and Denmark)",
+    "Short dashed white outer lines + white center line (Norway uses longer dashes and yellow center lines)",
+    "Yellow-interior warning signs with red border (unlike white-interior signs in Denmark/Germany)"
+  ],
+  "regional_coverage_note": "Country-level v0.1 profile; municipal streetlight and regional Småland/Norrland variations planned for v0.2+."
+}

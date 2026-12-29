@@ -1,0 +1,35 @@
+{
+  "iso2": "KR",
+  "name": "South Korea",
+  "region": "Asia",
+  "driving_side": "right",
+  "tld": ".kr",
+  "calling_code": "+82",
+  "scripts": [
+    "Hangul",
+    "Latin"
+  ],
+  "diacritics": [],
+  "road_markings": "Yellow single or double center line (often double yellow on wider avenues) paired with crisp solid white edge lines and blue bus-only lanes.",
+  "bollards": "Low orange/amber flexible delineators and black-and-white striped highway median posts.",
+  "poles_and_lights": "Tall cylindrical concrete poles with DIAGONAL yellow-and-black hazard sleeves extending higher up the lower shaft (clear separator from Japan's vertical stripes).",
+  "license_plates": "Long modern white European-proportion plate (often small blue 'KOR' side band on newer series) or older green/white compact plates; Hangul syllable in center.",
+  "signage": "Hexagonal red STOP sign reading '정지'; green directional expressway/city overhead boards in Korean + English; blue street-name arrow signs mounted on poles.",
+  "street_suffixes": [
+    "ro",
+    "gil",
+    "daero",
+    "dong",
+    "gu",
+    "si",
+    "로",
+    "길"
+  ],
+  "environment": "Clusters of numbered high-rise beige apartment blocks backing forested granite mountains, dense vertical neon/acrylic shop signage in commercial blocks.",
+  "disambiguators": [
+    "Hangul alphabet (circular/angular block letters) + right-hand traffic",
+    "DIAGONAL yellow-black pole wraps (vs Japan's vertical wraps)",
+    "Road signs ending in -ro / -gil / -daero with green directional boards"
+  ],
+  "regional_coverage_note": "Country-level v0.1 profile; provincial dialing prefixes pending."
+}

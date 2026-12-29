@@ -1,0 +1,40 @@
+{
+  "iso2": "GR",
+  "name": "Greece",
+  "region": "Europe",
+  "driving_side": "right",
+  "tld": ".gr",
+  "calling_code": "+30",
+  "scripts": [
+    "Greek",
+    "Latin"
+  ],
+  "diacritics": [
+    "ά",
+    "έ",
+    "ή",
+    "ί",
+    "ό",
+    "ύ",
+    "ώ"
+  ],
+  "road_markings": "White edge lines and occasional faded dashed center lines; stone/concrete low curbs along dry mountain roads.",
+  "bollards": "Thin white posts with red/white reflectors or dark/black top bands, frequently missing or dusty on secondary rural routes.",
+  "poles_and_lights": "Raw octagonal/round concrete poles and wooden poles with crossbars; rooftop solar hot-water cylinders ubiquitous on apartment roofs.",
+  "license_plates": "White EU plate ('GR' blue left strip), 3 Greek-Latin shared letters + hyphen + 4 digits.",
+  "signage": "Bilingual road direction signs: top line in yellow Greek script, bottom line in white Latin transliteration on blue background (green for motorways).",
+  "street_suffixes": [
+    "Οδός",
+    "Λεωφόρος",
+    "Πλατεία",
+    "Odos",
+    "Leoforos"
+  ],
+  "environment": "Dry limestone hills, olive groves, whitewashed or pale cream flat-roofed buildings with solar water heaters and terracotta balconies.",
+  "disambiguators": [
+    "Greek alphabet paired with bilingual yellow-Greek / white-Latin highway boards",
+    "Ubiquitous rooftop cylindrical solar water heaters on concrete apartment roofs",
+    "Mediterranean scrub, dry rocky mountains, and bright overhead sun"
+  ],
+  "regional_coverage_note": "Country-level v0.1 profile; mainland vs Cyclades/Crete island styles pending."
+}

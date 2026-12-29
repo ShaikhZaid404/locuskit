@@ -1,0 +1,32 @@
+{
+  "iso2": "TH",
+  "name": "Thailand",
+  "region": "Asia",
+  "driving_side": "left",
+  "tld": ".th",
+  "calling_code": "+66",
+  "scripts": [
+    "Thai",
+    "Latin"
+  ],
+  "diacritics": [],
+  "road_markings": "Yellow center lines and solid white outer edge lines; painted red-and-white or yellow-and-white concrete curbs for parking rules.",
+  "bollards": "Short concrete kilometer markers painted white with black tops and crisp horizontal/shield route numbers.",
+  "poles_and_lights": "Signature SQUARE-section concrete utility poles with vertical rows of small holes running along the lower shaft + heavy black coiled telecom cables.",
+  "license_plates": "Light/white rectangular plates with black Thai script (green text for trucks, yellow for taxis/commercial), often faint pastel background on modern private plates.",
+  "signage": "White-background highway route shields with bird/Garuda silhouette (highways 1–4 digits); bilingual Thai/English directional boards; octagonal red 'หยุด' STOP sign.",
+  "street_suffixes": [
+    "Soi",
+    "Thanon",
+    "Road",
+    "ซอย",
+    "ถนน"
+  ],
+  "environment": "Tropical greenery, banana/palm trees, concrete shophouses with metal rolling shutters, corrugated roofs, ornate golden temple silhouettes.",
+  "disambiguators": [
+    "Rounded looped Thai script written without spaces between words",
+    "Square-section concrete utility poles with rows of small holes",
+    "Left-hand traffic + yellow center lines + white Garuda highway shields"
+  ],
+  "regional_coverage_note": "Country-level v0.1 profile; Bangkok vs northern/southern terrain cues pending."
+}

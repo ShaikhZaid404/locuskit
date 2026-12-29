@@ -1,0 +1,37 @@
+{
+  "iso2": "FI",
+  "name": "Finland",
+  "region": "Europe",
+  "driving_side": "right",
+  "tld": ".fi",
+  "calling_code": "+358",
+  "scripts": [
+    "Latin"
+  ],
+  "diacritics": [
+    "ä",
+    "ö",
+    "å"
+  ],
+  "road_markings": "Solid white outer edge lines on most main highways (unlike Sweden's dashed outer lines) with white center lines.",
+  "bollards": "White cylindrical or flat post with horizontal black top band and vertical white/yellow reflective strip.",
+  "poles_and_lights": "Plain wooden poles with dark transformer mounts and simple galvanized steel street lights; frequent orange snow-plow stakes in winter/shoulder seasons.",
+  "license_plates": "White EU plate with blue left 'FIN' strip, 3 letters + hyphen + 1 to 3 digits.",
+  "signage": "Blue square pedestrian crossing sign with 5 stripes (Finland uses 5; Sweden/Norway use 4); bilingual Finnish/Swedish street signs in coastal cities; yellow warning signs with red border.",
+  "street_suffixes": [
+    "katu",
+    "tie",
+    "kuja",
+    "polku",
+    "tori",
+    "väylä",
+    "gatan"
+  ],
+  "environment": "Very flat boreal terrain, dense birch and Scots pine corridors, numerous lakes, pale gravel shoulders, minimalist modern Nordic apartment blocks.",
+  "disambiguators": [
+    "Double vowels/consonants in text (aa, ee, ii, oo, uu, ää, öö, kk, tt)",
+    "Solid white outer edge line (vs dashed in Sweden)",
+    "Pedestrian crossing sign shows 5 stripes instead of 4"
+  ],
+  "regional_coverage_note": "Country-level v0.1 profile; Åland and Lapland regional notes pending."
+}

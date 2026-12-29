@@ -1,0 +1,39 @@
+{
+  "iso2": "NZ",
+  "name": "New Zealand",
+  "region": "Oceania",
+  "driving_side": "left",
+  "tld": ".co.nz",
+  "calling_code": "+64",
+  "scripts": [
+    "Latin"
+  ],
+  "diacritics": [
+    "ā",
+    "ē",
+    "ī",
+    "ō",
+    "ū"
+  ],
+  "road_markings": "White edge lines with yellow no-passing dashed/solid center lines and crisp white passing lines.",
+  "bollards": "White flexible flat edge posts featuring a distinct THICK RED WRAP BAND (with white/red reflectors) — instant visual separator from Australia!",
+  "poles_and_lights": "Wooden or round concrete utility poles, neat rural galvanized metal farm gates, very clean uncluttered road corridors.",
+  "license_plates": "Short white plates with crisp black characters (no yellow state plates like NSW Australia).",
+  "signage": "Green SH (State Highway) shields in red-edged teardrop/shield shape; yellow diamond warning signs; bilingual English/Māori macrons on newer public signs.",
+  "street_suffixes": [
+    "Road",
+    "Street",
+    "Avenue",
+    "Terrace",
+    "Drive",
+    "Place",
+    "Quay"
+  ],
+  "environment": "Lush deep-green temperate hills, sheep/dairy pastures, snow-capped volcanic peaks, tree ferns, corrugated steel gable roofs, wooden weatherboard homes.",
+  "disambiguators": [
+    "White edge posts with THICK RED WRAP BAND (Australia's are plain white with small reflectors)",
+    "Māori macrons (ā, ē, ī, ō, ū) and place names starting with 'Wh-', 'Te', 'Ngā-'",
+    "Red State Highway shields + lush dark-green alpine/fern scenery"
+  ],
+  "regional_coverage_note": "Country-level v0.1 profile; North vs South Island vegetation differences pending."
+}

@@ -1,0 +1,42 @@
+{
+  "iso2": "FR",
+  "name": "France",
+  "region": "Europe",
+  "driving_side": "right",
+  "tld": ".fr",
+  "calling_code": "+33",
+  "scripts": [
+    "Latin"
+  ],
+  "diacritics": [
+    "é",
+    "è",
+    "ê",
+    "à",
+    "ç",
+    "ô",
+    "î",
+    "œ"
+  ],
+  "road_markings": "Long dashed white outer edge lines (longer cadence than Sweden) with white center lines and crisp pedestrian zebra bars.",
+  "bollards": "White cylindrical rounded-top post with red slanted/wrapped reflective band below a gray/white domed cap.",
+  "poles_and_lights": "Concrete utility poles with vertical ladder cutouts ('échelle') and small blue numbered identification plaques common nationwide.",
+  "license_plates": "White EU plate with blue strips on BOTH the left ('F') and the right (regional coat of arms + department number).",
+  "signage": "White-and-red-bordered town entry signs showing city name; white directional blades with D/N route caps in yellow/red; blue-and-green framed street name plaques.",
+  "street_suffixes": [
+    "rue",
+    "avenue",
+    "boulevard",
+    "place",
+    "impasse",
+    "allée",
+    "chemin"
+  ],
+  "environment": "Pale limestone or pastel stucco facades with louvered wooden shutters, Mansard zinc roofs in cities, cypress/plane-tree avenues.",
+  "disambiguators": [
+    "Blue strips on BOTH left and right sides of white plates (unlike Italy's smaller front plate)",
+    "Concrete 'ladder' cutout poles with blue plaques",
+    "Cylindrical bollards with red wrap band and D-road yellow tabs"
+  ],
+  "regional_coverage_note": "Country-level v0.1 profile; department codes give exact sub-regional hints."
+}

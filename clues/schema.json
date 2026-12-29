@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rhodex.uptify.site/schemas/locuskit-country.v0.1.json",
+  "title": "LocusKit Country Clue Record",
+  "type": "object",
+  "required": [
+    "iso2",
+    "name",
+    "region",
+    "driving_side",
+    "tld",
+    "calling_code",
+    "scripts",
+    "road_markings",
+    "bollards",
+    "poles_and_lights",
+    "license_plates",
+    "signage",
+    "environment",
+    "disambiguators"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "iso2": { "type": "string", "pattern": "^[A-Z]{2}$" },
+    "name": { "type": "string", "minLength": 2 },
+    "region": {
+      "type": "string",
+      "enum": ["Europe", "Asia", "North America", "South America", "Oceania"]
+    },
+    "driving_side": { "type": "string", "enum": ["left", "right"] },
+    "tld": { "type": "string", "pattern": "^\\." },
+    "calling_code": { "type": "string", "pattern": "^\\+[0-9]+$" },
+    "scripts": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "diacritics": { "type": "array", "items": { "type": "string" } },
+    "road_markings": { "type": "string", "minLength": 10 },
+    "bollards": { "type": "string", "minLength": 10 },
+    "poles_and_lights": { "type": "string", "minLength": 10 },
+    "license_plates": { "type": "string", "minLength": 10 },
+    "signage": { "type": "string", "minLength": 10 },
+    "street_suffixes": { "type": "array", "items": { "type": "string" } },
+    "environment": { "type": "string", "minLength": 10 },
+    "disambiguators": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "regional_coverage_note": { "type": "string" }
+  }
+}

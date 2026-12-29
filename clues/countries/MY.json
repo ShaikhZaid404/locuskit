@@ -1,0 +1,31 @@
+{
+  "iso2": "MY",
+  "name": "Malaysia",
+  "region": "Asia",
+  "driving_side": "left",
+  "tld": ".my",
+  "calling_code": "+60",
+  "scripts": [
+    "Latin"
+  ],
+  "diacritics": [],
+  "road_markings": "Crisp wide asphalt roads, white center/edge lines, black-and-white striped curbs, raised concrete medians.",
+  "bollards": "White posts with clean horizontal red/yellow reflector strips along highways.",
+  "poles_and_lights": "Round concrete poles often bearing small rectangular black stickers near eye level (on mainland utility poles — distinct clue!).",
+  "license_plates": "Black license plates with clean crisp white text (NO expiry date stamp below the digits, unlike Indonesia).",
+  "signage": "Green highway signs (expressways 'E-') and blue federal/state road signs ('Jalan'); octagonal red 'BERHENTI' STOP sign.",
+  "street_suffixes": [
+    "Jalan",
+    "Lorong",
+    "Persiaran",
+    "Lebuh",
+    "Taman"
+  ],
+  "environment": "Palm-oil plantations, lush equatorial rainforest, modern concrete terrace housing estates, covered urban walkways, colorful shophouses.",
+  "disambiguators": [
+    "Octagonal STOP sign reads 'BERHENTI' (Indonesia typically uses 'STOP' or octagonal red without BERHENTI)",
+    "Black plates with white text WITHOUT expiry MM·YY stamp",
+    "Mainland concrete utility poles with rectangular black stickers + yellow diamond warning signs"
+  ],
+  "regional_coverage_note": "Country-level v0.1 profile; Peninsular vs Sabah/Sarawak cues pending."
+}

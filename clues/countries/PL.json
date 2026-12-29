@@ -1,0 +1,44 @@
+{
+  "iso2": "PL",
+  "name": "Poland",
+  "region": "Europe",
+  "driving_side": "right",
+  "tld": ".pl",
+  "calling_code": "+48",
+  "scripts": [
+    "Latin"
+  ],
+  "diacritics": [
+    "ł",
+    "ś",
+    "ć",
+    "ź",
+    "ż",
+    "ą",
+    "ę",
+    "ń",
+    "ó"
+  ],
+  "road_markings": "White outer edge lines and dashed/solid center lines; frequent red-painted asphalt pedestrian/bike crossings.",
+  "bollards": "White flat-faced post with horizontal red reflective wrap band near the top (white rectangle on left, red rectangle on right).",
+  "poles_and_lights": "Signature concrete utility poles with neat vertical rows of oval/rectangular ladder holes running cleanly up the shaft.",
+  "license_plates": "White EU plate ('PL' blue left strip), 2-3 letter county code + space + alphanumeric mix (green EV plates exist).",
+  "signage": "Yellow-background warning triangles with red border; green national/regional direction boards, blue motorway boards; distinctive white-and-red rectangular route tabs.",
+  "street_suffixes": [
+    "ulica",
+    "ul.",
+    "aleja",
+    "al.",
+    "plac",
+    "pl.",
+    "osiedle",
+    "droga"
+  ],
+  "environment": "Wide rural farmland strips, birch/pine belts, stucco-and-tile houses, historic central squares, colorful pastel panel blocks in towns.",
+  "disambiguators": [
+    "Polish diacritics ł, ś, ć, ź, ż, ą, ę, ń in shopfronts and signs",
+    "Concrete poles with continuous clean holes up the shaft + red-wrap bollards",
+    "Yellow-interior warning triangles with red borders (unlike Czechia's white interior)"
+  ],
+  "regional_coverage_note": "Country-level v0.1 profile; voivodeship plate prefixes deferred to v0.2."
+}

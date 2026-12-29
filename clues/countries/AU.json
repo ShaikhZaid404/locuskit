@@ -1,0 +1,33 @@
+{
+  "iso2": "AU",
+  "name": "Australia",
+  "region": "Oceania",
+  "driving_side": "left",
+  "tld": ".com.au",
+  "calling_code": "+61",
+  "scripts": [
+    "Latin"
+  ],
+  "diacritics": [],
+  "road_markings": "Crisp white dashed/solid center lines and solid white edge lines; wide straight rural shoulders with sealed rumble strips.",
+  "bollards": "White flexible flat paddle guideposts with rectangular red reflector on left edge and white reflector on right edge (no full red band wrap like New Zealand).",
+  "poles_and_lights": "Stobie poles (two vertical steel I-beams filled with concrete) are iconic in South Australia; wooden poles elsewhere with tall simple street lamps.",
+  "license_plates": "Short crisp white or yellow plates (state-colored text: NSW yellow/white, VIC white/blue, QLD maroon, WA blue) — heavily blurred in Street View.",
+  "signage": "Yellow diamond warning signs with black icons; green directional signs with white text and alphanumeric route tabs (M/A/B/C); crisp black-on-white street-name blades.",
+  "street_suffixes": [
+    "Street",
+    "Road",
+    "Avenue",
+    "Drive",
+    "Parade",
+    "Highway",
+    "Circuit"
+  ],
+  "environment": "Eucalyptus/gum trees with pale flaky bark, iron/tin pitched roofs with wide verandas, arid red/ochre soil inland, wide suburban cul-de-sacs.",
+  "disambiguators": [
+    "Left-hand traffic + eucalyptus trees + arid ochre soil/grass",
+    "White guideposts WITHOUT New Zealand's thick red horizontal wrap band",
+    "Stobie steel-and-concrete poles pinpoint South Australia"
+  ],
+  "regional_coverage_note": "Country-level v0.1 profile; state-level plate/pole profiles deferred to v0.2."
+}

@@ -1,0 +1,43 @@
+{
+  "iso2": "BR",
+  "name": "Brazil",
+  "region": "South America",
+  "driving_side": "right",
+  "tld": ".com.br",
+  "calling_code": "+55",
+  "scripts": [
+    "Latin"
+  ],
+  "diacritics": [
+    "ã",
+    "õ",
+    "ç",
+    "á",
+    "é",
+    "í",
+    "ó",
+    "ú",
+    "ê"
+  ],
+  "road_markings": "Yellow single/double center lines paired with white outer edge lines; painted white concrete speed bumps ('lombada') marked with diagonal yellow stripes.",
+  "bollards": "White low roadside posts with yellow/red reflectors; frequent steel barriers along winding coastal Serra highways.",
+  "poles_and_lights": "Signature ladder-style RECTANGULAR concrete utility poles with clean rectangular cutouts/slots running vertically up the center.",
+  "license_plates": "Mercosur white plate featuring a thick solid BLUE horizontal bar across the top edge (legacy gray plates still circulate on older cars).",
+  "signage": "Black-backed road signs (very common across Brazil — strong visual meta/physical cue!); octagonal red 'PARE' STOP sign; green highway shields ('BR-').",
+  "street_suffixes": [
+    "Rua",
+    "Avenida",
+    "Av.",
+    "Travessa",
+    "Alameda",
+    "Estrada",
+    "Rodovia"
+  ],
+  "environment": "Rich terracotta/red laterite soil along highway cuts, lush tropical palms, brick-block walls with barbed/electric fences, corrugated ceramic roofs, orange-tiled eaves.",
+  "disambiguators": [
+    "Portuguese diacritics ã, õ, ç + 'PARE' STOP + 'Rua/Avenida/Rodovia' signage",
+    "Mercosur plates with thick blue top bar + ladder-cutout rectangular concrete poles",
+    "Black backs on road signs paired with rich red terracotta soil"
+  ],
+  "regional_coverage_note": "Country-level v0.1 profile; DDD area code & state plate breakdown deferred to v0.2."
+}

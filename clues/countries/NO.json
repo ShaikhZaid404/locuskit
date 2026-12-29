@@ -1,0 +1,37 @@
+{
+  "iso2": "NO",
+  "name": "Norway",
+  "region": "Europe",
+  "driving_side": "right",
+  "tld": ".no",
+  "calling_code": "+47",
+  "scripts": [
+    "Latin"
+  ],
+  "diacritics": [
+    "æ",
+    "ø",
+    "å"
+  ],
+  "road_markings": "Yellow single or double center line paired with longer dashed white outer edge lines (strong separator from Sweden).",
+  "bollards": "White slanted-top or black-capped narrow posts with crisp rectangular white reflector strip on the right side facing traffic.",
+  "poles_and_lights": "Wooden utility poles with metal caps or simple galvanized steel streetlight masts; tunnel portals and snow-marker bamboo/orange poles common in highlands.",
+  "license_plates": "Crisp white plate with optional blue 'N' strip (commercial vehicles often have green plates with black text); format 2 letters + 5 digits.",
+  "signage": "Blue square pedestrian crossing sign with 4 stripes; yellow-background warning signs with black icons and red border; green directional signs for national routes, white for local.",
+  "street_suffixes": [
+    "gate",
+    "gata",
+    "veien",
+    "vei",
+    "vegen",
+    "allé",
+    "plass"
+  ],
+  "environment": "Steep fjords, sheer rock walls, waterfalls, colorful coastal timber cladding (red, ochre, white), dense guardrails along winding mountain passes.",
+  "disambiguators": [
+    "Uses æ/ø/å (not ä/ö like Sweden/Finland)",
+    "Yellow center line + longer dashed white outer lines separates from Sweden",
+    "Green license plates on vans/commercial vehicles are distinctly Norwegian"
+  ],
+  "regional_coverage_note": "Country-level v0.1 profile; fjord vs eastern inland forestry nuances partial."
+}

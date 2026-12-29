@@ -1,0 +1,34 @@
+{
+  "iso2": "GB",
+  "name": "United Kingdom",
+  "region": "Europe",
+  "driving_side": "left",
+  "tld": ".co.uk",
+  "calling_code": "+44",
+  "scripts": [
+    "Latin"
+  ],
+  "diacritics": [],
+  "road_markings": "White center lines with double yellow 'no waiting' lines painted along curbs; zig-zag white lines approaching pedestrian crossings.",
+  "bollards": "Black-and-white bollards with thin red reflector strip on left edge and white on right (facing traffic); illuminated amber Belisha beacons at zebra crossings.",
+  "poles_and_lights": "Tall metallic street lamps with thin swan-neck or modern LED brackets; wooden telecom poles with iron step bars in rural villages.",
+  "license_plates": "White front plate and bright yellow rear plate (rectangular or square rear), flat black sans-serif font; post-Brexit blue 'UK' strip optional.",
+  "signage": "Green direction signs on primary A-roads, white on local roads, blue on motorways (M-roads); crisp circular speed signs with red ring; distinctive 'GIVE WAY' inverted triangle.",
+  "street_suffixes": [
+    "Road",
+    "Street",
+    "Lane",
+    "Close",
+    "Crescent",
+    "Avenue",
+    "Drive",
+    "Mews"
+  ],
+  "environment": "Red/brown brick terraced housing with chimney pots, hedgerow country lanes, stone walls in uplands, overcast marine skies.",
+  "disambiguators": [
+    "Left-hand traffic paired with white front / yellow rear plates (Ireland uses white front & rear)",
+    "Double yellow curb lines + zig-zag lines at crossings with orange Belisha beacons",
+    "Green primary route signs using Transport typeface"
+  ],
+  "regional_coverage_note": "Country-level v0.1 profile; Scotland/Wales bilingual signage nuances pending."
+}

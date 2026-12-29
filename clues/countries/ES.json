@@ -1,0 +1,41 @@
+{
+  "iso2": "ES",
+  "name": "Spain",
+  "region": "Europe",
+  "driving_side": "right",
+  "tld": ".es",
+  "calling_code": "+34",
+  "scripts": [
+    "Latin"
+  ],
+  "diacritics": [
+    "ñ",
+    "á",
+    "é",
+    "í",
+    "ó",
+    "ú",
+    "ü"
+  ],
+  "road_markings": "Continuous white outer lines on highways; frequent thick white crosswalk stripes with blue/white curb markings for regulated parking.",
+  "bollards": "White triangular/flat delineator post with yellow-orange vertical rectangular reflector (right side) or white pair (left).",
+  "poles_and_lights": "Concrete or hollow steel poles carrying insulated bundles along older streets; modern aluminum arched urban lamp posts.",
+  "license_plates": "White EU plate ('E' blue left strip), 4 digits + 3 consonants (no vowels).",
+  "signage": "Blue square pedestrian crossing sign with figure on 8 stripes; blue autovía ('A') / autopista ('AP') shields; bilingual signs in Catalonia, Basque Country, Galicia.",
+  "street_suffixes": [
+    "calle",
+    "avenida",
+    "plaza",
+    "paseo",
+    "carrer",
+    "camino",
+    "ronda"
+  ],
+  "environment": "Terracotta curved roof tiles, warm stucco walls with metal balconies, olive/almond groves, dry ochre hills inland and Mediterranean pines.",
+  "disambiguators": [
+    "Pedestrian crossing sign has 8 distinct white stripes (highest in Western Europe)",
+    "Presence of ñ, Catalan 'carrer', and 4-digit + 3-consonant 'E' plates",
+    "Warm ochre/terracotta Iberian palette with Spanish/Catalan storefronts"
+  ],
+  "regional_coverage_note": "Country-level v0.1 profile; autonomous community script guides planned."
+}

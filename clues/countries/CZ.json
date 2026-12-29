@@ -1,0 +1,45 @@
+{
+  "iso2": "CZ",
+  "name": "Czechia",
+  "region": "Europe",
+  "driving_side": "right",
+  "tld": ".cz",
+  "calling_code": "+420",
+  "scripts": [
+    "Latin"
+  ],
+  "diacritics": [
+    "ř",
+    "ě",
+    "ů",
+    "č",
+    "š",
+    "ž",
+    "á",
+    "é",
+    "í",
+    "ó",
+    "ú",
+    "ý"
+  ],
+  "road_markings": "Solid white edge lines and dashed white center lines; bus/tram dedicated lanes common in urban centers.",
+  "bollards": "White triangular/beveled post with angled black/dark band containing orange-red reflectors (blue reflector on bridges/icy sections).",
+  "poles_and_lights": "Concrete or steel tubular poles, tram overhead catenary wires in major cities, simple arched metal street lamps.",
+  "license_plates": "White EU plate ('CZ' blue left strip), first character + letter (region code, e.g., A=Prague) + digits.",
+  "signage": "Red-and-white horizontal street nameplates with crisp white serif/sans text; blue directional arrows for local towns, green for highways; yellow-ringed red/white warning triangles differ from Poland (white interior in CZ).",
+  "street_suffixes": [
+    "ulice",
+    "náměstí",
+    "třída",
+    "nábřeží",
+    "cesta",
+    "sady"
+  ],
+  "environment": "Rolling Central European hills, red-tile roofs, mustard/cream stucco buildings, hop fields and neat rural orchards.",
+  "disambiguators": [
+    "Diacritics ř, ě, ů separate Czechia cleanly from Slovakia and Poland",
+    "Red-bordered street nameplates + blue reflector bollards near bridges",
+    "White-interior warning triangles (Poland uses yellow interior)"
+  ],
+  "regional_coverage_note": "Country-level v0.1 profile; Bohemia vs Moravia cues pending."
+}

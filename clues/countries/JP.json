@@ -1,0 +1,36 @@
+{
+  "iso2": "JP",
+  "name": "Japan",
+  "region": "Asia",
+  "driving_side": "left",
+  "tld": ".jp",
+  "calling_code": "+81",
+  "scripts": [
+    "Kanji",
+    "Hiragana",
+    "Katakana",
+    "Latin"
+  ],
+  "diacritics": [],
+  "road_markings": "Ultra-clean asphalt; yellow center lines indicate no-passing zones; diamond symbols warn ahead of crosswalks; crisp white edge lines.",
+  "bollards": "Short white or amber flexible delineators and guardrails with crisp orange/white reflector discs; snow arrows mounted overhead in Hokkaido/Tohoku.",
+  "poles_and_lights": "Signature tall cylindrical concrete utility poles with VERTICAL yellow-and-black striped hazard wraps at base, small attached metal plates, and white vertical address plates.",
+  "license_plates": "Short wide-ish rectangular plates: white with green text (private standard), BRIGHT YELLOW with black text (kei cars), green with white text (commercial).",
+  "signage": "Inverted blue triangle '止まれ' (TOMARE) STOP sign; blue highway direction signs with route hexagons; compact white horizontal pedestrian signals.",
+  "street_suffixes": [
+    "dori",
+    "cho",
+    "machi",
+    "ku",
+    "shi",
+    "丁目",
+    "通り"
+  ],
+  "environment": "Compact tiled roofs, clean narrow alleys with vending machines, power cables high across tight streets, cedars/bamboo on steep green hillsides.",
+  "disambiguators": [
+    "Hiragana/Katakana mixed with Kanji + inverted blue '止まれ' STOP sign",
+    "Vertical yellow-black striped wraps on cylindrical utility poles (Korea uses diagonal!)",
+    "Yellow kei-car plates + diamond crosswalk approach markings"
+  ],
+  "regional_coverage_note": "Country-level v0.1 profile; pole-guy/plate regional prefectures deferred to v0.2."
+}

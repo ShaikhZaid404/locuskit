@@ -1,0 +1,36 @@
+{
+  "iso2": "DK",
+  "name": "Denmark",
+  "region": "Europe",
+  "driving_side": "right",
+  "tld": ".dk",
+  "calling_code": "+45",
+  "scripts": [
+    "Latin"
+  ],
+  "diacritics": [
+    "æ",
+    "ø",
+    "å"
+  ],
+  "road_markings": "White solid or thick dashed outer lines; frequent dedicated asphalt bicycle tracks separated by low curbs; white dashed center lines.",
+  "bollards": "White beveled/cylindrical post with yellow reflector/band on the right traffic edge and white reflector on the left edge.",
+  "poles_and_lights": "Clean tubular metal poles and suspended wire street lights over urban intersections; minimal overhead wooden power lines compared to Norway/Sweden.",
+  "license_plates": "White plate with thin red border around the entire rectangle (with or without left blue EU 'DK' strip); commercial vehicles often carry yellow plates.",
+  "signage": "Blue square pedestrian sign; white-background warning signs with red border (separates from yellow in SE/NO/FI); iconic white low-mounted horizontal street-name plates with black text.",
+  "street_suffixes": [
+    "gade",
+    "vej",
+    "allé",
+    "stræde",
+    "plads",
+    "boulevard"
+  ],
+  "environment": "Very flat coastal farmland, wind turbines, red-brick terraced homes with clay tile or thatched roofs, neatly hedged rural lanes.",
+  "disambiguators": [
+    "Thin red border around white license plates (and yellow commercial plates)",
+    "Uses æ/ø/å like Norway, but warning signs have white interiors (not yellow)",
+    "Yellow-right / white-left bollard reflectors"
+  ],
+  "regional_coverage_note": "Country-level v0.1 profile; island-specific signage differences pending."
+}

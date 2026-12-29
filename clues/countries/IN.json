@@ -1,0 +1,42 @@
+{
+  "iso2": "IN",
+  "name": "India",
+  "region": "Asia",
+  "driving_side": "left",
+  "tld": ".in",
+  "calling_code": "+91",
+  "scripts": [
+    "Devanagari",
+    "Latin",
+    "Tamil",
+    "Telugu",
+    "Kannada",
+    "Malayalam",
+    "Bengali",
+    "Gujarati",
+    "Gurmukhi"
+  ],
+  "diacritics": [],
+  "road_markings": "Frequent black-and-white or yellow-and-black striped concrete curbs and speed-breaker rumble strips; white/yellow dashed lane markings on national highways.",
+  "bollards": "Concrete kilometer stones painted yellow/white (National Highways), green/white (State Highways), or orange/white (rural PMGSY roads) plus black-yellow hazard posts.",
+  "poles_and_lights": "Raw square/rectangular concrete poles (some with small horizontal bars), steel lattice poles, or blue/silver municipal streetlights carrying bundled overhead wires.",
+  "license_plates": "White private plates, yellow commercial/taxi/auto plates, green electric-vehicle plates; 2-letter state prefix (MH, DL, KA, TN, GJ, UP, RJ, KL, WB, etc.) + 2-digit RTO code.",
+  "signage": "Green/blue bilingual highway direction gantries (English + regional script); iconic white-yellow/black NH-number mile markers; hand-painted concrete walls and shop signboards.",
+  "street_suffixes": [
+    "Road",
+    "Marg",
+    "Path",
+    "Nagar",
+    "Gali",
+    "Chowk",
+    "Cross",
+    "Main"
+  ],
+  "environment": "Dense mixed storefronts, balconies with grills, water tanks on flat concrete roofs, autorickshaws/two-wheelers, tropical/subtropical palms, banyan, and neem trees.",
+  "disambiguators": [
+    "Left-hand traffic + 2-letter state RTO code on white/yellow/green EV plates (gives direct state hint!)",
+    "Regional Indic scripts: Devanagari (North/West/Central), Dravidian curves (South), Bengali (East), Gurmukhi (Punjab)",
+    "Yellow-and-white / green-and-white painted highway milestone stones"
+  ],
+  "regional_coverage_note": "Country-level v0.1 profile; dedicated IN-<STATE> sub-division JSONs scheduled for v0.2."
+}
